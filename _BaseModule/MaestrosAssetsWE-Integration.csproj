@@ -16,8 +16,8 @@
   <PropertyGroup>
     <LangVersion>12</LangVersion>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
-    <ModId></ModId>
-    <Version>1.0</Version>
+    <ModId>144126</ModId>
+    <Version>1.0.6</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
     <DisplayName>Maestro's Assets Dynamic Features (WE-Addon)</DisplayName>

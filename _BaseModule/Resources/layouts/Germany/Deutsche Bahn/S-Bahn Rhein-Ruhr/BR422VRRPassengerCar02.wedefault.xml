@@ -21,9 +21,9 @@
     <children>
       <self itemName="Background">
         <transform alignment="Left" arrayAxisOrder="XYZ">
-          <offsetPosition x="2.05" y="2.8099997" z="1.512" />
+          <offsetPosition x="1.70000029" y="2.83999968" z="1.515" />
           <offsetRotation x="-0" y="0" z="0" />
-          <scale x="1.15" y="0.15" z="1" />
+          <scale x="1.1" y="0.15" z="1" />
           <mustDraw>1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
@@ -164,9 +164,9 @@
     <children>
       <self itemName="Background">
         <transform alignment="Left" arrayAxisOrder="XYZ">
-          <offsetPosition x="1.305" y="2.8099997" z="1.512" />
+          <offsetPosition x="1.66500282" y="2.83500028" z="1.515" />
           <offsetRotation x="-0" y="0" z="0" />
-          <scale x="1.15" y="0.15" z="1" />
+          <scale x="1.1" y="0.15" z="1" />
           <mustDraw>1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />

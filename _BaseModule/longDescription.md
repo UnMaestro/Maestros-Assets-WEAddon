@@ -16,6 +16,7 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 ## Features
 - Works **automatically**, you don't need any WE knowledge whatsoever!
 - Dynamic Line and Destination Boards
+- Wagon Number on ICE's
 - Supported Font Changing via WE Module
 - Supported Company Decals Support (**Generic Sets only**)
 
@@ -34,19 +35,27 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 
 ## Supported Assets
 - [S-Bahn Rhein-Ruhr](https://mods.paradoxplaza.com/mods/137904/Any)
-- [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
-
-## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rostock](https://mods.paradoxplaza.com/mods/143463/Any)
-- [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
+- [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
 - [SF PCC Streetcar](https://mods.paradoxplaza.com/mods/142965/Any)
-- [VGN-VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
-- [Generic Mercedes Benz Citaro Set](https://mods.paradoxplaza.com/mods/139557/Any)
-- [Generic Br422-Br430 Set](https://mods.paradoxplaza.com/mods/138056/Any)
+- [DB Fernvekehr | ICE4](https://mods.paradoxplaza.com/mods/147492/Any)
+- [Dresden DVB | NGT DXDD, eCitaro](https://mods.paradoxplaza.com/mods/151761/Any)
+- [Generic S-Bahn Pack Set](https://mods.paradoxplaza.com/mods/138056/Any)
 - [Generic S-Stock Metro](https://mods.paradoxplaza.com/mods/142315/Any)
 - [Generic Talent Set](https://mods.paradoxplaza.com/mods/143606/Any)
+- [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
+- [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
+- [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
+
+## Unsupported Yet Assets (WE-Assets excluded)
+- [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
+- [VGN-VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
 - [Extended Cargo Transport Pack](https://mods.paradoxplaza.com/mods/134159/Any)
+- [S-Bahn Stuttgart]()
+- [S-Bahn München]()
+- [S-Bahn Nürnberg]()
+
 ---
 
 ##  Credits and Special Thanks
