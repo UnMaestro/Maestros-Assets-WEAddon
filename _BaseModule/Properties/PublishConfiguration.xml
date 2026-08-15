@@ -40,6 +40,9 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 ## Supported Assets
 - [S-Bahn Rhein-Ruhr](https://mods.paradoxplaza.com/mods/137904/Any)
 - [S-Bahn Rostock](https://mods.paradoxplaza.com/mods/143463/Any)
+- [S-Bahn Stuttgart](https://mods.paradoxplaza.com/mods/154343/Any)
+- [S-Bahn München](https://mods.paradoxplaza.com/mods/154344/Any)
+- [S-Bahn Nürnberg](https://mods.paradoxplaza.com/mods/154345/Any)
 - [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
 - [SF PCC Streetcar](https://mods.paradoxplaza.com/mods/142965/Any)
@@ -51,14 +54,17 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
 - [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
 - [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
+- [Generic ICx](https://mods.paradoxplaza.com/mods/147666/Any)
+- [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
 - [VGN-VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
 - [Extended Cargo Transport Pack](https://mods.paradoxplaza.com/mods/134159/Any)
-- [S-Bahn Stuttgart]()
-- [S-Bahn München]()
-- [S-Bahn Nürnberg]()
+- [S-Bahn Rhein-Neckar]()
+- [S-Bahn Rhein-Main]()
+- [Transdev NWB Set]()
+- [bwegt Pack]()
 
 ---
 
@@ -67,19 +73,16 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 
 ---
 
-##  Enjoy &amp; Share Your Feedback!</LongDescription>
+##  Enjoy!</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/maestros-assets-dynamic-features-we-addon.1922742/" />
-  <ModVersion Value="1.0.6" />
+  <ModVersion Value="1.0.7.1" />
   <GameVersion Value="1.*" />
-  <ChangeLog># Version 1.0.6
+  <ChangeLog># Version 1.0.7.1
 
 ## Support added for
-- Generic Flexity Tram Set
-- Dresden DVB Set
-
-## Fixes
-- Fixed Citaro Layout not having an Back Display when XTM is active</ChangeLog>
+- Generic Flexity Tram | NGT DXDD (2/3/4/7-Car Set)
+- DB Fernverkehr ICE 4 NRW Paket Additions</ChangeLog>
   <Tag Value="Code Mod" />
   <Screenshot Value="Screenshots\Screenshot_1.jpg" />
   <Screenshot Value="Screenshots\Screenshot_2.jpg" />

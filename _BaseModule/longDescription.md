@@ -36,6 +36,9 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 ## Supported Assets
 - [S-Bahn Rhein-Ruhr](https://mods.paradoxplaza.com/mods/137904/Any)
 - [S-Bahn Rostock](https://mods.paradoxplaza.com/mods/143463/Any)
+- [S-Bahn Stuttgart](https://mods.paradoxplaza.com/mods/154343/Any)
+- [S-Bahn München](https://mods.paradoxplaza.com/mods/154344/Any)
+- [S-Bahn Nürnberg](https://mods.paradoxplaza.com/mods/154345/Any)
 - [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
 - [SF PCC Streetcar](https://mods.paradoxplaza.com/mods/142965/Any)
@@ -47,14 +50,17 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
 - [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
 - [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
+- [Generic ICx](https://mods.paradoxplaza.com/mods/147666/Any)
+- [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
 - [VGN-VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
 - [Extended Cargo Transport Pack](https://mods.paradoxplaza.com/mods/134159/Any)
-- [S-Bahn Stuttgart]()
-- [S-Bahn München]()
-- [S-Bahn Nürnberg]()
+- [S-Bahn Rhein-Neckar]()
+- [S-Bahn Rhein-Main]()
+- [Transdev NWB Set]()
+- [bwegt Pack]()
 
 ---
 
@@ -63,4 +69,4 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 
 ---
 
-##  Enjoy & Share Your Feedback!
+##  Enjoy!
