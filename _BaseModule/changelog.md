@@ -1,5 +1,10 @@
-# Version 1.0.7.1
+# Version 1.0.8
 
 ## Support added for
-- Generic Flexity Tram | NGT DXDD (2/3/4/7-Car Set)
-- DB Fernverkehr ICE 4 NRW Paket Additions
+- Generic S-Bahn Berlin Set
+- S-Bahn Berlin Set
+- Generic ICx Additions
+- Zeeburg ICE 4 Additions
+
+## Misc
+- Sorted the List of Supported Assets

@@ -17,7 +17,7 @@
     <LangVersion>12</LangVersion>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
     <ModId>144126</ModId>
-    <Version>1.0.7.1</Version>
+    <Version>1.0.8</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
     <DisplayName>Maestro's Assets Dynamic Features (WE-Addon)</DisplayName>
@@ -26,7 +26,7 @@
     <GitHubLink>https://github.com/UnMaestro/Maestros-Assets-WEAddon</GitHubLink>
     <YoutubeLink></YoutubeLink>
     <DiscordLink>https://discord.com/channels/1024242828114673724/1456375325637349540</DiscordLink>
-    <PayPalLink></PayPalLink>
+    <PayPalLink>https://www.paypal.com/paypalme/pas1800</PayPalLink>
     <KoFiLink>https://ko-fi.com/unmaestro</KoFiLink>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>

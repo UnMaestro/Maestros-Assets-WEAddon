@@ -10,6 +10,7 @@ This Mod will just replace WE on my Custom Assets, WE-Assets will get another co
 ### Note
 - A Default Layout will not be loaded if you dont have the asset, which is good, but there will be an "Error"-WriteEverywhere Message in the Startmenu saying
 it can't load "xyz.wedefault" Layout. It should not be counted as an Error but you can ignore that.
+- You need Xtended Transport Manager to have working Destinations Signs, check Optionals down below
 
 ---
 
@@ -34,29 +35,31 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [Public Transport Vehicles Texts & Decals](https://mods.paradoxplaza.com/mods/96103/Windows) - Optional custom Font Support
 
 ## Supported Assets
+- [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
+- [DB Fernvekehr: ICE 4](https://mods.paradoxplaza.com/mods/147492/Any)
+- [Dresden DVB | NGT DXDD, eCitaro](https://mods.paradoxplaza.com/mods/151761/Any)
+- [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
+- [S-Bahn Berlin](https://mods.paradoxplaza.com/mods/157217/Any)
+- [S-Bahn München](https://mods.paradoxplaza.com/mods/154344/Any)
+- [S-Bahn Nürnberg](https://mods.paradoxplaza.com/mods/154345/Any)
 - [S-Bahn Rhein-Ruhr](https://mods.paradoxplaza.com/mods/137904/Any)
 - [S-Bahn Rostock](https://mods.paradoxplaza.com/mods/143463/Any)
 - [S-Bahn Stuttgart](https://mods.paradoxplaza.com/mods/154343/Any)
-- [S-Bahn München](https://mods.paradoxplaza.com/mods/154344/Any)
-- [S-Bahn Nürnberg](https://mods.paradoxplaza.com/mods/154345/Any)
-- [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
-- [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
 - [SF PCC Streetcar](https://mods.paradoxplaza.com/mods/142965/Any)
-- [DB Fernvekehr | ICE4](https://mods.paradoxplaza.com/mods/147492/Any)
-- [Dresden DVB | NGT DXDD, eCitaro](https://mods.paradoxplaza.com/mods/151761/Any)
+
+- [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
+- [Generic ICx](https://mods.paradoxplaza.com/mods/147666/Any)
+- [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
+- [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
+- [Generic S-Bahn Berlin Set](https://mods.paradoxplaza.com/mods/157539/Any)
 - [Generic S-Bahn Pack Set](https://mods.paradoxplaza.com/mods/138056/Any)
 - [Generic S-Stock Metro](https://mods.paradoxplaza.com/mods/142315/Any)
 - [Generic Talent Set](https://mods.paradoxplaza.com/mods/143606/Any)
-- [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
-- [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
-- [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
-- [Generic ICx](https://mods.paradoxplaza.com/mods/147666/Any)
 - [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
-- [VGN-VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
-- [Extended Cargo Transport Pack](https://mods.paradoxplaza.com/mods/134159/Any)
+- [VGN VAG+ESTW Set](https://mods.paradoxplaza.com/mods/140798/Any)
 - [S-Bahn Rhein-Neckar]()
 - [S-Bahn Rhein-Main]()
 - [Transdev NWB Set]()
