@@ -115,7 +115,7 @@
           <offsetPosition x="0" y="1.01500022" z="7.25299549" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.175" y="0.175" z="1" />
-          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <mustDraw formulae="&amp;K45WE_PTVehicleModule.Formulaes.SettingsFn;Trams_CompanyDecals">1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
           <arrayInstancesData>
@@ -127,7 +127,7 @@
           <image>SquareLogo</image>
         </imageMesh>
         <defaultStyle>
-          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;BelzontWE.Builtin.WEColorsFn;GetContrastColor">E68600FF</color>
+          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;K45WE_PTVMVehicleFn;GetContrastColorTram">E68600FF</color>
           <emissiveColor>FFFFFFFF</emissiveColor>
           <metallic>0</metallic>
           <smoothness>0</smoothness>
@@ -139,7 +139,6 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
-      <variable key="!module" value="ExtendedTransportManager" />
     </children>
   </children>
   <children>
@@ -262,7 +261,7 @@
           <offsetPosition x="-5.440003" y="2.71999955" z="0.9450003" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.2" y="0.2" z="1" />
-          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <mustDraw formulae="&amp;K45WE_PTVehicleModule.Formulaes.SettingsFn;Trams_CompanyDecals">1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
           <arrayInstancesData>
@@ -274,14 +273,13 @@
           <image>WideSideLogo</image>
         </imageMesh>
         <decalStyle affectSmoothness="false" drawOrder="0">
-          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;BelzontWE.Builtin.WEColorsFn;GetContrastColor">E68600FF</color>
+          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;K45WE_PTVMVehicleFn;GetContrastColorTram">E68600FF</color>
           <metallic>0</metallic>
           <smoothness>0</smoothness>
           <normalOpacity>0</normalOpacity>
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
-      <variable key="!module" value="ExtendedTransportManager" />
     </children>
   </children>
   <children>
@@ -306,7 +304,7 @@
     <children>
       <self itemName="LineNumber">
         <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
-          <offsetPosition x="-2.9" y="2.19" z="1.28" />
+          <offsetPosition x="-2.9" y="2.21" z="1.28" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.1" y="0.1" z="1" />
           <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled">1</mustDraw>
@@ -338,7 +336,7 @@
     <children>
       <self itemName="Destination">
         <transform alignment="Left" arrayAxisOrder="XYZ">
-          <offsetPosition x="-3.42999458" y="2.21500039" z="1.28" />
+          <offsetPosition x="-3.42999458" y="2.23500037" z="1.28" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.05" y="0.05" z="1" />
           <mustDraw>1</mustDraw>
@@ -369,7 +367,7 @@
     <children>
       <self itemName="LineName">
         <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
-          <offsetPosition x="-2.9" y="2.19" z="1.28" />
+          <offsetPosition x="-2.9" y="2.21" z="1.28" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.1" y="0.1" z="1" />
           <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
@@ -404,7 +402,7 @@
           <offsetPosition x="5.51001644" y="2.67999959" z="0.875000358" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.2" y="0.2" z="1" />
-          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <mustDraw formulae="&amp;K45WE_PTVehicleModule.Formulaes.SettingsFn;Trams_CompanyDecals">1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
           <arrayInstancesData>
@@ -416,14 +414,14 @@
           <image>WideSideLogo</image>
         </imageMesh>
         <decalStyle affectSmoothness="false" drawOrder="0">
-          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;BelzontWE.Builtin.WEColorsFn;GetContrastColor">E68600FF</color>
+          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;K45WE_PTVMVehicleFn;GetContrastColorTram">E68600FF</color>
           <metallic>0</metallic>
           <smoothness>0</smoothness>
           <normalOpacity>0</normalOpacity>
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
-      <variable key="!module" value="ExtendedTransportManager" />
+
     </children>
   </children>
 </WELayout>

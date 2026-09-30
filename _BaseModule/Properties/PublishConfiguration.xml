@@ -1,22 +1,16 @@
 <Publish>
   <ModId Value="144126" />
   <DisplayName Value="Maestro's Assets Dynamic Features (WE-Addon)" />
-  <ShortDescription Value="A WriteEverywhere Module to add Dynamic Features to my Train Assets" />
+  <ShortDescription Value="A WriteEverywhere Module to add Dynamic Features, like Displays and more, to my Public Transport Assets" />
   <LongDescription># Maestro's Asset Dynamic WE-Addon
 
 Hello,
 this mod integrates WriteEverywhere dynamic elements on my own Assets. It give's me more control over all the WE Features for the Vehicles and centralize everything i make.
 This Mod will expend over time and replace the WE Stuff on assets with this versions WE.
 
-This Mod will just replace WE on my Custom Assets, WE-Assets will get another conversation later.
-
-
 ### Note
-- A Default Layout will not be loaded if you dont have the asset, which is good, but there will be an "Error"-WriteEverywhere Message in the Startmenu saying
-it can't load "xyz.wedefault" Layout. It should not be counted as an Error but you can ignore that.
-- You need Xtended Transport Manager to have working Destinations Signs, check Optionals down below
+- You need Xtended Transport Manager to have **working Destinations Signs**, check Optionals down below
 
----
 
 ## Features
 - Works **automatically**, you don't need any WE knowledge whatsoever!
@@ -29,7 +23,6 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - Custom "Welcome" Message with Language Support on Props
 - Own Version of Static Destination
 - The List will expand probably
----
 
 ##  Requirements
 - [Write Everywhere](https://mods.paradoxplaza.com/mods/92908/Windows) – required
@@ -39,9 +32,9 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [Public Transport Vehicles Texts &amp; Decals](https://mods.paradoxplaza.com/mods/96103/Windows) - Optional custom Font Support
 
 ## Supported Assets
-- [Belgian MIVB/STIB Set](https://mods.paradoxplaza.com/mods/143901/Any)
+- [Belgian MIVB/STIB](https://mods.paradoxplaza.com/mods/143901/Any)
 - [DB Fernvekehr: ICE 4](https://mods.paradoxplaza.com/mods/147492/Any)
-- [Dresden DVB | NGT DXDD, eCitaro](https://mods.paradoxplaza.com/mods/151761/Any)
+- [Dresden DVB](https://mods.paradoxplaza.com/mods/151761/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
 - [S-Bahn Berlin](https://mods.paradoxplaza.com/mods/157217/Any)
 - [S-Bahn München](https://mods.paradoxplaza.com/mods/154344/Any)
@@ -51,15 +44,20 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [S-Bahn Stuttgart](https://mods.paradoxplaza.com/mods/154343/Any)
 - [SF PCC Streetcar](https://mods.paradoxplaza.com/mods/142965/Any)
 
+- [Generic ADL Bus Set](https://mods.paradoxplaza.com/mods/158457/Any)
 - [Generic Flexity Tram Set](https://mods.paradoxplaza.com/mods/151909/Any)
 - [Generic ICx](https://mods.paradoxplaza.com/mods/147666/Any)
 - [Generic Mercedes Benz Bus Pack](https://mods.paradoxplaza.com/mods/139557/Any)
 - [Generic PCC Streetcar](https://mods.paradoxplaza.com/mods/144907/Any)
 - [Generic S-Bahn Berlin Set](https://mods.paradoxplaza.com/mods/157539/Any)
-- [Generic S-Bahn Pack Set](https://mods.paradoxplaza.com/mods/138056/Any)
+- [Generic S-Bahn Pack](https://mods.paradoxplaza.com/mods/138056/Any)
 - [Generic S-Stock Metro](https://mods.paradoxplaza.com/mods/142315/Any)
+- [Generic Siemens Mireo](https://mods.paradoxplaza.com/mods/160944/Any)
 - [Generic Talent Set](https://mods.paradoxplaza.com/mods/143606/Any)
 - [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
+
+- Generic Diesel Regio Train Pack:
+    - [BR612](https://mods.paradoxplaza.com/mods/159055/Any)
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
@@ -67,30 +65,26 @@ it can't load "xyz.wedefault" Layout. It should not be counted as an Error but y
 - [S-Bahn Rhein-Neckar]()
 - [S-Bahn Rhein-Main]()
 - [Transdev NWB Set]()
-- [bwegt Pack]()
+- DB Regio Baden-Württemberg bwegt Pack:
+    - BR612
+    - Mireo (BR463)
+    - Coradia LINT 54 (BR648)
+    - Talent 2 (BR442)
 
----
 
 ##  Credits and Special Thanks
 - To **Klyte45** for the WriteEverywhere mod and everything else he teached me.
 
----
 
-##  Enjoy!</LongDescription>
+##  Enjoy and don't forget to Like an Follow!</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/maestros-assets-dynamic-features-we-addon.1922742/" />
-  <ModVersion Value="1.0.8" />
+  <ModVersion Value="1.0.11.2" />
   <GameVersion Value="1.*" />
-  <ChangeLog># Version 1.0.8
+  <ChangeLog>## Version 1.0.11.2
 
-## Support added for
-- Generic S-Bahn Berlin Set
-- S-Bahn Berlin Set
-- Generic ICx Additions
-- Zeeburg ICE 4 Additions
-
-## Misc
-- Sorted the List of Supported Assets</ChangeLog>
+### Fixes
+- Fixed Generic Berlin Company Decal issues</ChangeLog>
   <Tag Value="Code Mod" />
   <Screenshot Value="Screenshots\Screenshot_1.jpg" />
   <Screenshot Value="Screenshots\Screenshot_2.jpg" />

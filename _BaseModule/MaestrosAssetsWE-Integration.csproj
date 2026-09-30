@@ -17,11 +17,11 @@
     <LangVersion>12</LangVersion>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
     <ModId>144126</ModId>
-    <Version>1.0.8</Version>
+    <Version>1.0.11.2</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
     <DisplayName>Maestro's Assets Dynamic Features (WE-Addon)</DisplayName>
-    <ShortDescription>A WriteEverywhere Module to add Dynamic Features to my Train Assets</ShortDescription>
+    <ShortDescription>A WriteEverywhere Module to add Dynamic Features, like Displays and more, to my Public Transport Assets</ShortDescription>
     <ForumLink>https://forum.paradoxplaza.com/forum/threads/maestros-assets-dynamic-features-we-addon.1922742/</ForumLink>
     <GitHubLink>https://github.com/UnMaestro/Maestros-Assets-WEAddon</GitHubLink>
     <YoutubeLink></YoutubeLink>

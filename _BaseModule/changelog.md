@@ -1,10 +1,5 @@
-# Version 1.0.8
+## Version 1.0.11.2
 
-## Support added for
-- Generic S-Bahn Berlin Set
-- S-Bahn Berlin Set
-- Generic ICx Additions
-- Zeeburg ICE 4 Additions
+### Fixes
+- Fixed Generic Berlin Company Decal issues
 
-## Misc
-- Sorted the List of Supported Assets

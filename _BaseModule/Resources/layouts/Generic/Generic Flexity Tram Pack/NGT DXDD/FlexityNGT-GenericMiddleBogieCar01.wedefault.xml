@@ -119,7 +119,7 @@
           <offsetPosition x="0" y="0.9999995" z="1.00500023" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.2" y="0.2" z="1" />
-          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <mustDraw formulae="&amp;K45WE_PTVehicleModule.Formulaes.SettingsFn;Trams_CompanyDecals">1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
           <arrayInstancesData>
@@ -131,7 +131,7 @@
           <image>WideSideLogo</image>
         </imageMesh>
         <decalStyle affectSmoothness="false" drawOrder="0">
-          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;BelzontWE.Builtin.WEColorsFn;GetContrastColor">E68600FF</color>
+          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;K45WE_PTVMVehicleFn;GetContrastColorTram">E68600FF</color>
           <metallic>0</metallic>
           <smoothness>0</smoothness>
           <normalOpacity>0</normalOpacity>
@@ -261,7 +261,7 @@
           <offsetPosition x="0" y="0.9999995" z="1.03500021" />
           <offsetRotation x="-0" y="0" z="0" />
           <scale x="0.2" y="0.2" z="1" />
-          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <mustDraw formulae="&amp;K45WE_PTVehicleModule.Formulaes.SettingsFn;Trams_CompanyDecals">1</mustDraw>
           <instanceCount>-1</instanceCount>
           <arraySpacingData />
           <arrayInstancesData>
@@ -273,7 +273,7 @@
           <image>WideSideLogo</image>
         </imageMesh>
         <decalStyle affectSmoothness="false" drawOrder="0">
-          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;BelzontWE.Builtin.WEColorsFn;GetContrastColor">E68600FF</color>
+          <color formulae="&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetMainMeshColor2/&amp;K45WE_PTVMVehicleFn;GetContrastColorTram">E68600FF</color>
           <metallic>0</metallic>
           <smoothness>0</smoothness>
           <normalOpacity>0</normalOpacity>
