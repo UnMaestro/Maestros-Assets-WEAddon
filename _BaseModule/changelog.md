@@ -1,5 +1,12 @@
-## Version 1.0.11.2
+# Version 1.0.12
 
-### Fixes
-- Fixed Generic Berlin Company Decal issues
+## Support Added for
+- bwegt: DB Regio Siemens Mireo
+- bwegt: DB Regio Bombardier RegioSwinger
+- Belgian SNCB: BR422
 
+## Updated
+- S-Bahn Rhein-Ruhr BR422
+
+## Added
+- New Line Display Backgrounds

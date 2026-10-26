@@ -28,7 +28,11 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [Public Transport Vehicles Texts & Decals](https://mods.paradoxplaza.com/mods/96103/Windows) - Optional custom Font Support
 
 ## Supported Assets
-- [Belgian MIVB/STIB](https://mods.paradoxplaza.com/mods/143901/Any)
+- [MIVB/STIB Citaro](https://mods.paradoxplaza.com/mods/143901/Any)
+- [SNCB/NMBS: BR422](https://mods.paradoxplaza.com/mods/163714/Any)
+- bwegt
+  - [BR612](https://mods.paradoxplaza.com/mods/162240/Any)
+  - [Siemens Mireo](https://mods.paradoxplaza.com/mods/162241/Any)
 - [DB Fernvekehr: ICE 4](https://mods.paradoxplaza.com/mods/147492/Any)
 - [Dresden DVB](https://mods.paradoxplaza.com/mods/151761/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
@@ -51,9 +55,9 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [Generic Siemens Mireo](https://mods.paradoxplaza.com/mods/160944/Any)
 - [Generic Talent Set](https://mods.paradoxplaza.com/mods/143606/Any)
 - [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
-
 - Generic Diesel Regio Train Pack:
     - [BR612](https://mods.paradoxplaza.com/mods/159055/Any)
+
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
@@ -61,12 +65,6 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [S-Bahn Rhein-Neckar]()
 - [S-Bahn Rhein-Main]()
 - [Transdev NWB Set]()
-- DB Regio Baden-Württemberg bwegt Pack:
-    - BR612
-    - Mireo (BR463)
-    - Coradia LINT 54 (BR648)
-    - Talent 2 (BR442)
-
 
 ##  Credits and Special Thanks
 - To **Klyte45** for the WriteEverywhere mod and everything else he teached me.

@@ -32,7 +32,11 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [Public Transport Vehicles Texts &amp; Decals](https://mods.paradoxplaza.com/mods/96103/Windows) - Optional custom Font Support
 
 ## Supported Assets
-- [Belgian MIVB/STIB](https://mods.paradoxplaza.com/mods/143901/Any)
+- [MIVB/STIB Citaro](https://mods.paradoxplaza.com/mods/143901/Any)
+- [SNCB/NMBS: BR422](https://mods.paradoxplaza.com/mods/163714/Any)
+- bwegt
+  - [BR612](https://mods.paradoxplaza.com/mods/162240/Any)
+  - [Siemens Mireo](https://mods.paradoxplaza.com/mods/162241/Any)
 - [DB Fernvekehr: ICE 4](https://mods.paradoxplaza.com/mods/147492/Any)
 - [Dresden DVB](https://mods.paradoxplaza.com/mods/151761/Any)
 - [London Underground Set](https://mods.paradoxplaza.com/mods/142250/Any)
@@ -55,9 +59,9 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [Generic Siemens Mireo](https://mods.paradoxplaza.com/mods/160944/Any)
 - [Generic Talent Set](https://mods.paradoxplaza.com/mods/143606/Any)
 - [Generic Zeeburg ICE 4](https://mods.paradoxplaza.com/mods/147607/Any)
-
 - Generic Diesel Regio Train Pack:
     - [BR612](https://mods.paradoxplaza.com/mods/159055/Any)
+
 
 ## Unsupported Yet Assets (WE-Assets excluded)
 - [S-Bahn Rheinland/Koeln](https://mods.paradoxplaza.com/mods/140670/Any)
@@ -65,12 +69,6 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 - [S-Bahn Rhein-Neckar]()
 - [S-Bahn Rhein-Main]()
 - [Transdev NWB Set]()
-- DB Regio Baden-Württemberg bwegt Pack:
-    - BR612
-    - Mireo (BR463)
-    - Coradia LINT 54 (BR648)
-    - Talent 2 (BR442)
-
 
 ##  Credits and Special Thanks
 - To **Klyte45** for the WriteEverywhere mod and everything else he teached me.
@@ -79,12 +77,20 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
 ##  Enjoy and don't forget to Like an Follow!</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/maestros-assets-dynamic-features-we-addon.1922742/" />
-  <ModVersion Value="1.0.11.2" />
+  <ModVersion Value="1.0.12" />
   <GameVersion Value="1.*" />
-  <ChangeLog>## Version 1.0.11.2
+  <ChangeLog># Version 1.0.12
 
-### Fixes
-- Fixed Generic Berlin Company Decal issues</ChangeLog>
+## Support Added for
+- bwegt: DB Regio Siemens Mireo
+- bwegt: DB Regio Bombardier RegioSwinger
+- Belgian SNCB: BR422
+
+## Updated
+- S-Bahn Rhein-Ruhr BR422
+
+## Added
+- New Line Display Backgrounds</ChangeLog>
   <Tag Value="Code Mod" />
   <Screenshot Value="Screenshots\Screenshot_1.jpg" />
   <Screenshot Value="Screenshots\Screenshot_2.jpg" />
@@ -92,6 +98,6 @@ This Mod will expend over time and replace the WE Stuff on assets with this vers
   <Dependency Id="92908" ModVersion="" DisplayName="Write Everywhere" />
   <ExternalLink Type="github" Url="https://github.com/UnMaestro/Maestros-Assets-WEAddon" />
   <ExternalLink Type="kofi" Url="https://ko-fi.com/unmaestro" />
-  <ExternalLink Type="discord" Url="https://discord.com/channels/1024242828114673724/1456375325637349540" />
+  <ExternalLink Type="discord" Url="https://discord.gg/DgH7rDKZ6r" />
   <ExternalLink Type="paypal" Url="https://www.paypal.com/paypalme/pas1800" />
 </Publish>
