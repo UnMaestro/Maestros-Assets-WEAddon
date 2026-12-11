@@ -39,6 +39,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="RightSmallIcon">
@@ -65,6 +68,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
   </children>
 </WELayout>

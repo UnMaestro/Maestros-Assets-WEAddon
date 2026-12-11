@@ -54,6 +54,9 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001502</updateGroup>
       </children>
       <children>
         <self itemName="numRight">
@@ -80,6 +83,8 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
       </children>
       <children>
         <self itemName="numBack">
@@ -106,6 +111,9 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001502</updateGroup>
       </children>
       <children>
         <self itemName="numFront">
@@ -132,7 +140,10 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
       </children>
+      <updateGroup>0x00000301</updateGroup>
     </children>
     <children>
       <self itemName="LHD Version">
@@ -174,6 +185,9 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001502</updateGroup>
       </children>
       <children>
         <self itemName="numRight">
@@ -200,6 +214,8 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
       </children>
       <children>
         <self itemName="numBack">
@@ -226,6 +242,9 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001502</updateGroup>
       </children>
       <children>
         <self itemName="numFront">
@@ -252,7 +271,12 @@
             <metallicOpacity>0</metallicOpacity>
           </decalStyle>
         </self>
+        <updateGroup>0x00001102</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
       </children>
+      <updateGroup>0x00000301</updateGroup>
     </children>
+    <updateGroup>0x00000401</updateGroup>
+    <updateGroup>0xF4600101</updateGroup>
   </children>
 </WELayout>

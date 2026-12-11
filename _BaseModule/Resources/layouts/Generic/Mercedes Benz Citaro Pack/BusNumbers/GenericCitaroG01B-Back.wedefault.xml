@@ -39,6 +39,11 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00001102</updateGroup>
+      <updateGroup>0x00001103</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
     </children>
+    <updateGroup>0x00000401</updateGroup>
+    <updateGroup>0xF4600101</updateGroup>
   </children>
 </WELayout>

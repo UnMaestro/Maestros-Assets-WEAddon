@@ -43,6 +43,7 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00001103</updateGroup>
     </children>
     <children>
       <self itemName="Wagon Number">
@@ -69,6 +70,7 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00001103</updateGroup>
     </children>
   </children>
   <children>
@@ -115,6 +117,7 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00001103</updateGroup>
     </children>
     <children>
       <self itemName="Wagon Number">
@@ -141,6 +144,7 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00001103</updateGroup>
     </children>
   </children>
 </WELayout>

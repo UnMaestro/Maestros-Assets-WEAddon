@@ -60,6 +60,11 @@
         </defaultStyle>
       </self>
       <variable key="!module" value="ExtendedTransportManager" />
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001103</updateGroup>
+      <updateGroup>0x00001104</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
     <children>
       <self itemName="LineNumber">
@@ -92,6 +97,11 @@
         </defaultStyle>
       </self>
       <variable key="!module" value="ExtendedTransportManager" />
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001001</updateGroup>
+      <updateGroup>0x00001101</updateGroup>
+      <updateGroup>0x00001103</updateGroup>
+      <updateGroup>0x00001104</updateGroup>
     </children>
     <children>
       <self itemName="Destination">
@@ -123,7 +133,14 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001002</updateGroup>
+      <updateGroup>0x00001101</updateGroup>
+      <updateGroup>0x00001103</updateGroup>
+      <updateGroup>0x00001104</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Icons">
@@ -165,6 +182,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="LeftLargeIcon">
@@ -191,6 +211,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="LeftSmallIcon">
@@ -217,6 +240,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="RightLargeIcon">
@@ -243,6 +269,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="RightSmallIcon">
@@ -269,6 +298,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
   </children>
 </WELayout>

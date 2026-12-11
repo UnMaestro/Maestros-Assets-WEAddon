@@ -65,7 +65,12 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00001001</updateGroup>
+        <updateGroup>0x00001101</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001104</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Destination Background">
@@ -120,7 +125,14 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00001002</updateGroup>
+        <updateGroup>0x00001101</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001104</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Line Name Background">
@@ -175,7 +187,12 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001104</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Serial ID">
@@ -205,6 +222,10 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001102</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="TrainDecal">
@@ -234,6 +255,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
   </children>
   <children>
@@ -306,7 +330,15 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00000501</updateGroup>
+        <updateGroup>0x00001002</updateGroup>
+        <updateGroup>0x00001101</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001104</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Serial ID">
@@ -331,6 +363,10 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001102</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="TrainDecal">
@@ -355,6 +391,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
   </children>
   <children>
@@ -427,7 +466,15 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000201</updateGroup>
+        <updateGroup>0x00000501</updateGroup>
+        <updateGroup>0x00001002</updateGroup>
+        <updateGroup>0x00001101</updateGroup>
+        <updateGroup>0x00001103</updateGroup>
+        <updateGroup>0x00001104</updateGroup>
+        <updateGroup>0x00001501</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
     <children>
       <self itemName="Serial ID">
@@ -452,6 +499,10 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001102</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
     <children>
       <self itemName="TrainDecal">
@@ -476,6 +527,9 @@
           <metallicOpacity>0</metallicOpacity>
         </decalStyle>
       </self>
+      <updateGroup>0x00000401</updateGroup>
+      <updateGroup>0x00001502</updateGroup>
+      <updateGroup>0xF4600104</updateGroup>
     </children>
   </children>
 </WELayout>
